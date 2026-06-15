@@ -1,0 +1,162 @@
+.sidebar {
+  width: 260px;
+  flex-shrink: 0;
+  background: var(--bg2);
+  border-right: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 14px;
+  border-bottom: 1px solid var(--border);
+  flex-shrink: 0;
+}
+
+.headerTitle {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text2);
+}
+
+.closeBtn {
+  background: none;
+  border: none;
+  color: var(--text3);
+  cursor: pointer;
+  font-size: 13px;
+  padding: 2px 4px;
+}
+.closeBtn:hover { color: var(--text2); }
+
+.saveBtn {
+  margin: 10px 12px 4px;
+  padding: 7px;
+  background: rgba(74,222,128,0.1);
+  border: 1px solid rgba(74,222,128,0.25);
+  border-radius: 6px;
+  color: var(--green);
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: var(--font-ui);
+  transition: background 0.15s;
+}
+.saveBtn:hover:not(:disabled) { background: rgba(74,222,128,0.18); }
+.saveBtn:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.newBtn {
+  margin: 6px 12px;
+  padding: 7px;
+  background: var(--bg3);
+  border: 1px dashed var(--border2);
+  border-radius: 6px;
+  color: var(--text3);
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  font-family: var(--font-ui);
+  transition: all 0.15s;
+}
+.newBtn:hover { color: var(--text2); border-color: var(--accent); }
+
+.newForm {
+  margin: 6px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.newInput {
+  background: var(--bg3);
+  border: 1px solid var(--accent);
+  border-radius: 6px;
+  padding: 7px 10px;
+  font-size: 12px;
+  color: var(--text);
+  font-family: var(--font-ui);
+  outline: none;
+}
+
+.newBtns { display: flex; gap: 6px; }
+
+.newConfirm {
+  flex: 1; padding: 5px;
+  background: var(--accent); color: white;
+  border: none; border-radius: 5px;
+  font-size: 11px; font-weight: 600;
+  cursor: pointer; font-family: var(--font-ui);
+}
+
+.newCancel {
+  flex: 1; padding: 5px;
+  background: var(--bg4); color: var(--text3);
+  border: 1px solid var(--border); border-radius: 5px;
+  font-size: 11px; cursor: pointer; font-family: var(--font-ui);
+}
+
+.list {
+  flex: 1;
+  overflow-y: auto;
+  padding: 6px 8px;
+}
+
+.hint {
+  font-size: 12px;
+  color: var(--text3);
+  text-align: center;
+  padding: 20px 12px;
+}
+
+.projectItem {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 8px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.1s;
+  margin-bottom: 2px;
+}
+.projectItem:hover { background: var(--bg3); }
+.projectItem.active { background: rgba(91,141,239,0.12); }
+
+.projectIcon { font-size: 16px; flex-shrink: 0; }
+
+.projectInfo { flex: 1; min-width: 0; }
+
+.projectName {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--text);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.projectMeta {
+  font-size: 10px;
+  color: var(--text3);
+  margin-top: 1px;
+}
+
+.deleteBtn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 13px;
+  opacity: 0;
+  transition: opacity 0.15s;
+  padding: 2px 4px;
+  border-radius: 4px;
+}
+.projectItem:hover .deleteBtn { opacity: 1; }
+.deleteBtnConfirm {
+  opacity: 1 !important;
+  background: rgba(248,113,113,0.15);
+  color: var(--red);
+}
